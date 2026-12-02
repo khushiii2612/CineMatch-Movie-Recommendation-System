@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineMatch | Movie Recommendations</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="glow glow-one"></div><div class="glow glow-two"></div>
+  <header class="nav"><a href="/" class="brand"><span class="brand-icon">▶</span> Cine<span>Match</span></a><span class="nav-badge">✦ MACHINE LEARNING PROJECT</span></header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="spark">✦</span> DISCOVER YOUR NEXT FAVORITE</div>
+      <h1>Great movies.<br><em>Better recommendations.</em></h1>
+      <p>Find your next movie night pick with a recommendation engine powered by collaborative filtering and cosine similarity.</p>
+      <div class="search-panel">
+        <label for="movieInput">WHAT MOVIE DID YOU ENJOY?</label>
+        <div class="search-row"><div class="input-wrap"><span class="search-icon">⌕</span><input id="movieInput" autocomplete="off" placeholder="Search a movie, e.g. Toy Story" aria-autocomplete="list" aria-controls="suggestions" /><div id="suggestions" class="suggestions hidden" role="listbox"></div></div><button id="recommendBtn">Find similar movies <span>→</span></button></div>
+        <div class="examples">Try: <button data-movie="Toy Story">Toy Story</button><button data-movie="Titanic">Titanic</button><button data-movie="Matrix">The Matrix</button><button data-movie="Forrest Gump">Forrest Gump</button></div>
+      </div>
+      <div id="status" class="status" aria-live="polite"></div>
+    </section>
+    <section id="results" class="results hidden"><div class="section-top"><div><div class="eyebrow">CURATED FOR YOU</div><h2>Your top 5 matches</h2><p id="selectedMovie"></p></div><span class="pill">✦ Based on user ratings</span></div><div id="movieGrid" class="movie-grid"></div></section>
+    <section class="how"><div class="how-title"><div class="eyebrow">BEHIND THE SCENES</div><h2>How it works</h2></div><div class="steps"><article><span class="step-num">01</span><h3>Pick a movie</h3><p>Search for a movie you already know and love.</p></article><article><span class="step-num">02</span><h3>Find similarities</h3><p>We compare patterns in movie ratings using cosine similarity.</p></article><article><span class="step-num">03</span><h3>Discover more</h3><p>Get five recommendations ranked by similarity.</p></article></div></section>
+  </main>
+  <footer>© CineMatch · Movie Recommendation System <span>Built with Python, Flask & JavaScript</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
